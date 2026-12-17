@@ -59,6 +59,23 @@ The interactive dashboard covers:
 
 The project includes a formula-driven Excel risk model, supporting datasets and Power BI development resources.
 
+## Dashboard Preview
+
+### Executive Summary
+![Executive Summary](01_Executive_Summary.png)
+
+### Mortgage & MBS Mechanics
+![Mortgage and MBS](02_Mortgage_MBS.png)
+
+### Leverage & Liquidity Stress
+![Leverage and Liquidity](03_Leverage_Liquidity.png)
+
+### Counterparty Contagion
+![Counterparty Contagion](04_Counterparty_Contagion.png)
+
+### Historical Crisis Timeline
+![Crisis Timeline](05_Crisis_Timeline.png)
+
 ## Model Limitations
 
 The model uses illustrative mortgage pool data and anonymized financial institutions. It assumes static balance sheets, single-factor mortgage defaults and one round of counterparty contagion.
