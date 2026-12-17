@@ -1,4 +1,10 @@
 # Financial Risk Modeling — 2008 Global Financial Crisis Analysis
+![Executive Summary](01_Executive_Summary.png)
+
+![Excel](https://img.shields.io/badge/Microsoft_Excel-Financial_Modeling-217346?logo=microsoftexcel)
+![Power BI](https://img.shields.io/badge/Power_BI-Data_Visualization-F2C811?logo=powerbi)
+![Risk](https://img.shields.io/badge/Financial_Risk-Stress_Testing-003366)
+![Status](https://img.shields.io/badge/Project-Completed-brightgreen)
 
 ## Project Overview
 
