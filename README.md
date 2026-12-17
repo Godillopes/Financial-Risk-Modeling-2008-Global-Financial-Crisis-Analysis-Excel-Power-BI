@@ -67,9 +67,6 @@ The project includes a formula-driven Excel risk model, supporting datasets and 
 
 ## Dashboard Preview
 
-### Executive Summary
-![Executive Summary](01_Executive_Summary.png)
-
 ### Mortgage & MBS Mechanics
 ![Mortgage and MBS](02_Mortgage_MBS.png)
 
